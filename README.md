@@ -64,11 +64,11 @@ await semaphore.wait_for_unblock();
 
 Create a semaphore with `max` concurrent permits.
 
-### `semaphore.acquire(id?: string): Promise<Releaser>`
+### `semaphore.acquire(): Promise<Releaser>`
 
 Acquire a permit. Returns a promise that resolves to a releaser function.
 
-### `semaphore.block(id?: string): Releaser`
+### `semaphore.block(): Releaser`
 
 Block the semaphore. Returns a releaser to unblock.
 
